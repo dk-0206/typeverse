@@ -4,9 +4,13 @@ A high-performance Java Web Application designed for typing speed development, e
 
 ---
 
-## Live Demo
+## 🚀 Live Demo
 
-Coming Soon (will be deployed after the first public release)
+https://typeversedemo.vercel.app
+
+The live demo runs entirely in Guest Mode using browser localStorage.
+
+The complete Java Servlet + MySQL backend implementation is available in this repository.
 
 ---
 
