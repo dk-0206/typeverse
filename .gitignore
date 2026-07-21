@@ -1,0 +1,78 @@
+# ============================================
+# TypeVerse — Complete Production .gitignore
+# ============================================
+
+# Compiled Java Bytecode
+*.class
+*.war
+*.ear
+*.nar
+
+# Build & Compilation Directories
+target/
+build/
+out/
+bin/
+src/main/webapp/WEB-INF/classes/
+
+# Maven & Gradle Artifacts
+.mvn/
+.gradle/
+gradle-app.setting
+
+# Eclipse IDE
+.metadata/
+.classpath
+.project
+.settings/
+*.tmp
+*.bak
+*.mec
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio Code, Obsidian & Antigravity Editor
+.vscode/
+.antigravity/
+.gemini/
+.obsidian/
+
+# Project & Personal Presentation Files
+Proj_Files/
+
+# Apache Tomcat & Server Runtime Artifacts
+*.log
+logs/
+work/
+temp/
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archives & Compressed Files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Sensitive Environment & Configuration Variants
+*.env
+application-local.properties
+config.properties
+db.properties
+
+# Temporary & Swap Files
+*.swp
+*.swo
+*~
+*.bak
